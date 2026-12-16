@@ -8,11 +8,20 @@ Qt（PySide6）と mpv（libmpv）で作っています。
 - ステッカー（文字のメモ）、回転・左右反転、選んでいる動画だけ音を出す
 - 保存形式：`.rboard`（JSON。動画・画像は場所だけを保存）
 
+## ダウンロード
+
+`download` フォルダから、お使いのパソコン用の ZIP をダウンロードしてください。
+
+- Windows：[reelboard-0.5.0.zip](download/reelboard-0.5.0.zip)（展開して `start.bat`）
+- Mac（Appleの部品のMac、macOS 14 以降）：[reelboard-mac-0.5.0.zip](download/reelboard-mac-0.5.0.zip)（展開して `start.command`）
+
+ファイルを開いたら、右上の「ダウンロード」ボタン（下向き矢印）で保存できます。
+
 使い方は `README.txt`（Windows）、`mac/README.txt`（Mac）、`Reelboard_マニュアル.docx` を見てください。
 
 ## このリポジトリに入っていないもの
 
-大きすぎるので、次の部品は配布用 ZIP にだけ入れています。
+大きすぎるので、次の部品はコードとしては置かず、`download` の ZIP にだけ入れています。
 
 | 部品 | 置き場所 | 入手元 |
 |---|---|---|

@@ -8,3 +8,6 @@ mac/python/
 __pycache__/
 *.pyc
 .DS_Store
+
+# 配布用 ZIP は download/ にだけ置く
+!download/*.zip
