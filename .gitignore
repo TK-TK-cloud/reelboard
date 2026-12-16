@@ -1,0 +1,10 @@
+# 大きな部品（GitHub に置けない大きさ。配布用 ZIP に入れる）
+libmpv/*.dll
+libmpv/*.dylib
+mac/python/
+# 配布用 ZIP・作業用ファイル
+*.zip
+*.log
+__pycache__/
+*.pyc
+.DS_Store

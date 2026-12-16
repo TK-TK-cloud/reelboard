@@ -1,0 +1,18 @@
+使用している外部部品（Mac版。配布前に改めて確認します）
+==========================================================
+
+libmpv（libmpv/ フォルダ）
+  media-kit/libmpv-darwin-build v0.7.3（macos-arm64-video-full）
+  https://github.com/media-kit/libmpv-darwin-build
+  mpv 0.36.0、FFmpeg 6.0 ほか。LGPL 版（GPL 部分を含まない設定）で作られたもの。
+  各部品のライセンス：mpv（LGPLv2.1+）、FFmpeg（LGPLv2.1+）、libass（ISC）、
+  dav1d（BSD）、freetype（FTL）、harfbuzz（MIT）、fribidi（LGPL）、libpng（libpng）、
+  mbedtls（Apache-2.0）、libxml2（MIT）、uchardet（MPL/GPL/LGPL）
+
+Python（python/ フォルダ）
+  python-build-standalone（astral-sh）CPython 3.12.16
+  https://github.com/astral-sh/python-build-standalone
+  ライセンス：PSF License ほか（python/lib/python3.12/LICENSE.txt）
+
+PySide6-Essentials（Qt for Python）… LGPLv3（初回起動時にインターネットから入れます）
+python-mpv … GPLv2+ / LGPLv2.1+（初回起動時にインターネットから入れます）

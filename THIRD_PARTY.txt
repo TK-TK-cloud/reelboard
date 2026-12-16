@@ -1,0 +1,13 @@
+﻿使用している外部部品（配布前に改めて確認します）
+
+libmpv (mpv 0.42.0-5-g55d3feb45, Windows x86_64)
+  入手元: https://sourceforge.net/projects/mpv-player-windows/files/libmpv/
+          mpv-dev-x86_64-20261108-git-55d3feb45c.7z（shinchiro/mpv-winbuild-cmake のビルド）
+  ライセンス: このビルドは GPL の部品を含むため GPLv2 以降として扱う必要があります。
+  https://mpv.io/ / https://github.com/mpv-player/mpv
+
+PySide6 (Qt for Python)  ライセンス: LGPLv3（または商用）
+  初回起動時に pip で入ります。
+
+python-mpv 1.0.8  ライセンス: GPLv2 以降 または LGPLv2.1 以降
+  初回起動時に pip で入ります。
